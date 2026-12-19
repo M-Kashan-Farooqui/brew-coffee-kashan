@@ -157,8 +157,8 @@
     </header>
 
     <nav>
-        <a href="index.HTML">HOME</a>
-        <a href="index.HTML#menu">MENU</a>
+        <a href="index.html">HOME</a>
+        <a href="index.html#menu">MENU</a>
         <a href="gallery.html">GALLERY</a>
         <a href="about.html">ABOUT-US</a>
         <a href="contact.html" class="active">CONTACT-US</a>
@@ -173,61 +173,64 @@
         </p>
     </section>
 
-    <section class="contact-container">
+    
+<section class="contact-container">
 
-        <div class="contact-info">
+    <div class="contact-info">
 
-            <h2>Get In Touch</h2>
+        <h2>Get In Touch</h2>
 
-            <p>
-                Have questions about our coffee or menu?
-                We are always happy to hear from our customers.
-            </p>
+        <p>
+            Have questions about our coffee or menu?
+            We are always happy to hear from our customers.
+        </p>
 
-            <p><strong>Email:</strong> Brewcoffee@gmail.com</p>
+        <p><strong>Email:</strong> Brewcoffee@gmail.com</p>
 
-            <p><strong>Phone:</strong> +92 345 2996597</p>
+        <p><strong>Phone:</strong> +92 345 2996597</p>
 
-            <p><strong>Opening Hours:</strong></p>
+        <p><strong>Opening Hours:</strong></p>
 
-            <p>
-                Monday - Friday: 9 AM - 10 PM
-                <br>
-                Saturday - Sunday: 10 AM - 11 PM
-            </p>
+        <p>
+            Monday - Friday: 9 AM - 10 PM
+            <br>
+            Saturday - Sunday: 10 AM - 11 PM
+        </p>
 
-        </div>
+    </div>
 
-        <div class="contact-form">
+    <div class="contact-form">
 
-            <h2>Send Us A Message</h2>
+        <h2>Send Us A Message</h2>
 
-            <form action="#" method="post">
+        <form action="https://formspree.io/f/meagkkly"
+              method="POST">
 
-                <label for="name">Your Name</label>
-                <input type="text" id="name"
-                       placeholder="Enter your name" required>
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required>
 
-                <label for="email">Your Email</label>
-                <input type="email" id="email"
-                       placeholder="Enter your email" required>
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
 
-                <label for="subject">Subject</label>
-                <input type="text" id="subject"
-                       placeholder="Enter subject">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject"
+                   placeholder="Enter subject" required>
 
-                <label for="message">Your Message</label>
-                <textarea id="message"
-                          placeholder="Write your message here..."
-                          required></textarea>
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message"
+                      placeholder="Write your message here..."
+                      required></textarea>
 
-                <button type="submit">SEND MESSAGE</button>
+            <button type="submit">SEND MESSAGE</button>
 
-            </form>
+        </form>
 
-        </div>
+    </div>
 
-    </section>
+</section>
+
 
     <section class="location-section">
 
